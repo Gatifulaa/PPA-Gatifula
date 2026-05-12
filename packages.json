@@ -1,12 +1,12 @@
 {
-  "public_key": "1c0ba82ae6da47aa6ea63108955f65eaa71bc73b60a8608fec6c7e78fe9006e9",
+  "public_key": "03c40f76ac0d1f58272bfe6930dad59ebd922703bc5e04d963b2e101e555e2a9",
   "stable": {
     "main": [
       {
-        "name": "modrinth",
-        "version": "0.13.14",
-        "url": "main/modrinth-0.13.14.una",
-        "hash": "7513f2607d9b88af8694f667aaff25345a41e5f2d4dcb840f3ebf31d907459ee"
+        "name": "fire",
+        "version": "150.0.2",
+        "url": "main/firefox-150.0.2.una",
+        "hash": "7f812b6f6017ef945e5a4a31e46d82a509268e357228a146af3077938b55b3e6"
       }
     ],
     "contrib": [],
